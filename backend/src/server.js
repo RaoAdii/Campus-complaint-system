@@ -6,7 +6,7 @@ const startServer = async () => {
   try {
     await testConnection();
     app.listen(env.port, () => {
-      console.log(`Server running on http://localhost:${env.port}`);
+      console.log(`Server running on http://localhost:4000`);
     });
   } catch (error) {
     console.error('Failed to start server:', error.message);
